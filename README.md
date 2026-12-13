@@ -2,11 +2,25 @@
 
 **IMAGO** adalah aplikasi web berbasis kecerdasan buatan (AI) untuk mengubah foto produk biasa menjadi foto katalog profesional hanya dalam satu klik, ditujukan khusus bagi pelaku UMKM yang belum sanggup menyewa studio foto maupun fotografer profesional. Projek ini dibangun untuk **Hackathon ARKAVIDIA 2026**.
 
-<!-- TODO: Tambahkan screenshot aplikasi setelah file gambar dimasukkan ke folder docs/
-![Landing Page IMAGO](docs/landing.png)
-![Halaman Editor IMAGO](docs/editor.png)
-![Perbandingan Hasil Sebelum & Sesudah](docs/result-before-after.png)
--->
+## Tampilan Aplikasi
+
+| Landing Page | Halaman Editor |
+| :---: | :---: |
+| ![Landing Page IMAGO](docs/landing.png) | ![Halaman Editor IMAGO](docs/editor.png) |
+
+## Contoh Hasil (Before & After)
+
+### 1. Mode Individual — Kategori F&B (Meja Kayu Klasik)
+
+| Foto Produk Asli (Before) | Hasil Generate IMAGO (After) |
+| :---: | :---: |
+| <img src="docs/bahan1.png" alt="Bahan 1" width="280" /> | <img src="docs/hasil1.png" alt="Hasil 1" width="280" /> |
+
+### 2. Mode Gabungan — Kategori Beauty (Luxury / Elegant)
+
+| Foto Produk Asli (3 Input) | Variasi Hasil 1 | Variasi Hasil 2 |
+| :---: | :---: | :---: |
+| <img src="docs/bahan2-1.jpeg" alt="Bahan 2-1" width="110" /><br/><img src="docs/bahan2-2.jpeg" alt="Bahan 2-2" width="110" /><br/><img src="docs/bahan2-3.jpeg" alt="Bahan 2-3" width="110" /> | <img src="docs/hasil2.png" alt="Hasil 2 Variasi 1" width="280" /> | <img src="docs/hasil2-2.png" alt="Hasil 2 Variasi 2" width="280" /> |
 
 ## Arsitektur
 
@@ -100,7 +114,15 @@ imago-app/
 ├── LICENSE
 ├── README.md
 ├── docs/
-│   └── .gitkeep              # TODO: landing.png, editor.png, result-before-after.png
+│   ├── landing.png
+│   ├── editor.png
+│   ├── bahan1.png
+│   ├── hasil1.png
+│   ├── bahan2-1.jpeg
+│   ├── bahan2-2.jpeg
+│   ├── bahan2-3.jpeg
+│   ├── hasil2.png
+│   └── hasil2-2.png
 ├── backend/
 │   ├── .env.example
 │   ├── main.py
