@@ -1,6 +1,6 @@
 # IMAGO
 
-**IMAGO** adalah aplikasi web berbasis kecerdasan buatan (AI) untuk mengubah foto produk biasa menjadi foto katalog profesional hanya dalam satu klik, ditujukan khusus bagi pelaku UMKM yang belum sanggup menyewa studio foto maupun fotografer profesional. Projek ini dibangun untuk **Hackathon ARKAVIDIA 2026**.
+**IMAGO** adalah aplikasi web berbasis kecerdasan buatan (AI) untuk mengubah foto produk biasa menjadi foto katalog profesional hanya dalam satu klik, ditujukan khusus bagi pelaku UMKM yang belum sanggup menyewa studio foto maupun fotografer profesional. Berawal dari proposal untuk **Hackathon ARKAVIDIA** dan dikembangkan menjadi purwarupa aplikasi web.
 
 ## Tampilan Aplikasi
 
