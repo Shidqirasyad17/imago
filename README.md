@@ -1,6 +1,6 @@
 # IMAGO
 
-**IMAGO** adalah aplikasi web berbasis kecerdasan buatan (AI) untuk mengubah foto produk biasa menjadi foto katalog profesional hanya dalam satu klik, ditujukan khusus bagi pelaku UMKM yang belum sanggup menyewa studio foto maupun fotografer profesional. Berawal dari proposal untuk **Hackathon ARKAVIDIA** dan dikembangkan menjadi purwarupa aplikasi web.
+**IMAGO** adalah aplikasi web berbasis kecerdasan buatan (AI) untuk mengubah foto produk biasa menjadi foto katalog profesional, ditujukan khusus bagi pelaku UMKM yang belum sanggup menyewa studio foto maupun fotografer profesional. Proposal diajukan pada **Hackathon ARKAVIDIA** (tidak lolos tahap proposal); aplikasi dikembangkan mandiri sebagai purwarupa.
 
 ## Tampilan Aplikasi
 
@@ -21,6 +21,12 @@
 | Foto Produk Asli (3 Input) | Variasi Hasil 1 | Variasi Hasil 2 |
 | :---: | :---: | :---: |
 | <img src="docs/bahan2-1.jpeg" alt="Bahan 2-1" width="110" /><br/><img src="docs/bahan2-2.jpeg" alt="Bahan 2-2" width="110" /><br/><img src="docs/bahan2-3.jpeg" alt="Bahan 2-3" width="110" /> | <img src="docs/hasil2.png" alt="Hasil 2 Variasi 1" width="280" /> | <img src="docs/hasil2-2.png" alt="Hasil 2 Variasi 2" width="280" /> |
+
+### 3. Ekspor Multi-Rasio (HTML5 Canvas)
+
+| Instagram Post (`1080×1080`) | Instagram Story (`1080×1920`) |
+| :---: | :---: |
+| <img src="docs/hasil1.png" alt="Ekspor Instagram Post 1080x1080" width="280" /> | <img src="docs/imago-instagram-story.png" alt="Ekspor Instagram Story 1080x1920" width="160" /> |
 
 ## Arsitektur
 
@@ -54,36 +60,35 @@ Upload foto produk (Frontend)
 
 ### 1. Backend
 
-1. Masuk ke direktori `backend/` dan salin file contoh environment:
-   ```bash
-   cd backend
-   cp .env.example .env
-   ```
-2. Buka `backend/.env` lalu isi `GOOGLE_API_KEY` dengan API key Google Gemini Anda:
-   ```env
-   GOOGLE_API_KEY=your_google_api_key_here
-   ```
-3. (Disarankan) Aktifkan virtual environment, lalu install dependensi:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Jalankan server FastAPI di port `8001`:
-   ```bash
-   uvicorn main:app --port 8001
-   ```
+Salin file contoh environment lalu isi `GOOGLE_API_KEY` di `backend/.env`:
+
+```bash
+cd backend
+cp .env.example .env
+```
+
+```env
+GOOGLE_API_KEY=your_google_api_key_here
+```
+
+(Disarankan menggunakan virtual environment) Install dependensi dan jalankan server FastAPI di port `8001`:
+
+```bash
+pip install -r requirements.txt
+uvicorn main:app --port 8001
+```
 
 ### 2. Frontend
 
-1. Buka terminal baru, masuk ke direktori `frontend/`, lalu install dependensi:
-   ```bash
-   cd frontend
-   npm install
-   ```
-2. Jalankan development server:
-   ```bash
-   npm run dev
-   ```
-3. Buka aplikasi di browser (default Vite: `http://localhost:5173`).
+Buka terminal baru, install dependensi, lalu jalankan development server:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Buka aplikasi di browser pada alamat default Vite: `http://localhost:5173`.
 
 > **Catatan:** Secara default, frontend memanggil backend di `http://localhost:8001` (dapat diubah melalui environment variable `VITE_API_URL`). Pastikan server backend sudah berjalan sebelum melakukan generate.
 
@@ -95,7 +100,7 @@ Upload foto produk (Frontend)
 
 ## Batasan & Rencana
 
-Projek ini merupakan purwarupa (*prototype*) hasil hackathon dengan beberapa batasan yang disadari:
+Projek ini merupakan purwarupa (*prototype*) mandiri dengan beberapa batasan yang disadari:
 
 - Hanya memiliki **satu endpoint** (`POST /generate/`).
 - **Tanpa autentikasi** dan manajemen pengguna.
@@ -118,6 +123,7 @@ imago-app/
 │   ├── editor.png
 │   ├── bahan1.png
 │   ├── hasil1.png
+│   ├── imago-instagram-story.png
 │   ├── bahan2-1.jpeg
 │   ├── bahan2-2.jpeg
 │   ├── bahan2-3.jpeg
